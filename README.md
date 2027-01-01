@@ -12,19 +12,40 @@ AIPICK(아이픽)은 사용자에게 꼭 맞는 AI와 학습 경로를 탐색하
 
 ---
 
-## 🏗 시스템 아키텍처
-
-### ERD
-![ER-D](https://private-user-images.githubusercontent.com/66471503/698866802-9dec6a87-4aaa-40f9-81fa-3551ee96d08f.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxMzAyNjUsIm5iZiI6MTc5NDEyOTk2NSwicGF0aCI6Ii82NjQ3MTUwMy82OTg4NjY4MDItOWRlYzZhODctNGFhYS00MGY5LTgxZmEtMzU1MWVlOTZkMDhmLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjExMDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMTA4VDA5MjYwNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQwMGQ4OGEwMTg0YTk4N2U4NDQ0ZmJjMGQ3OThmMmRkYWE5OGZkOWE1OTI3N2E5N2QxOGY2MWFlMjU5NzEzMjAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.DA3UR87XniFPSffR9j6KDLLiiF3cP2Roznfw3x2dOKo)
-
-### Flowchart
-![Flowchart](https://private-user-images.githubusercontent.com/66471503/698866974-217a4da3-07ab-4d69-88ab-5b3a9488eccb.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTQxMzAyMTUsIm5iZiI6MTc5NDEyOTkxNSwicGF0aCI6Ii82NjQ3MTUwMy82OTg4NjY5NzQtMjE3YTRkYTMtMDdhYi00ZDY5LTg4YWItNWIzYTk0ODhlY2NiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjExMDglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMTA4VDA5MjUxNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIxZjg2OTkyZTM3YzljZTU3ZWRlNDBiNDg0YTVhZjY0ODBkZTkxYjFiNWVmYjI2NDIyZDdiYzBjOGRiMzdjYzMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.jIjiphYdgq4uwyRnxj9cIDZ-RBx7TabM93A3cZN2_9I)
+## 🛠 기술 스택
+* **Frontend**: HTML, CSS, JavaScript
+* **Backend**: PHP (PDO)
+* **Database**: MySQL
 
 ---
 
-## 💻 담당 기능 상세
+## 🏗 시스템 아키텍처
 
-### 1. 🔐 회원가입, 로그인 및 마이페이지
-* **회원가입/로그인**: 필수 및 선택 약관 동의(이메일 수신 동의 등) 기능을 구현하였으며, 입력 항목 누락 및 비밀번호 조건(영문/숫자/특수문자 조합 10~16자) 불충족 시 토스트 알림을 통해 유효성 검사를 수행합니다.
-* **마이페이지**: 닉네임, 이메일, 비밀번호 변경 기능과 이메일 수신 동의 체크박스(AJAX 방식)를 구현하였으며, 회원 탈퇴 시 DB에서 정보가 삭제되도록 설계했습니다.
-* **문의 기능**: 사용자가 '나의 문의 내역'을 한눈에 조회할 수 있도록 하였으며, 관리자 답변 완료 시 파란색 라벨로 시각적 인지도를 높였습니다. 또한, 개인정보 보호를 위해 직접 문의 내역을 삭제할 수 있는 기능을 구현했습니다.
+### ERD
+![ERD](https://github.com/user-attachments/assets/9dec6a87-4aaa-40f9-81fa-3551ee96d08f)
+
+### Flowchart
+![Flowchart](https://github.com/user-attachments/assets/217a4da3-07ab-4d69-88ab-5b3a9488eccb)
+
+---
+
+## 💻 담당 기능 상세 (노성겸)
+
+### 1. 🔐 회원가입 및 로그인
+* 필수/선택 약관 동의 화면을 구현하고, 선택 항목인 이메일 수신 동의 여부를 회원 정보와 함께 저장했습니다.
+* 아이디, 비밀번호(영문/숫자/특수문자 조합 10~16자), 이메일, 닉네임 형식을 검사하고 조건에 맞지 않으면 알림창으로 안내합니다.
+* 아이디와 닉네임 중복을 서버에서 확인하고, 비밀번호는 bcrypt로 해시해 저장합니다.
+
+### 2. 👤 마이페이지
+* 닉네임, 이메일, 비밀번호 변경과 이메일 수신 동의 설정을 AJAX(Fetch API)로 처리해 화면 이동 없이 요청합니다.
+* 비밀번호를 변경할 때 현재 비밀번호를 먼저 확인합니다.
+* 회원 탈퇴 시 DB에서 회원 정보를 삭제하고 세션을 종료합니다.
+
+### 3. 💬 1:1 문의
+* 사용자가 문의를 작성하고 '나의 문의 내역'에서 조회할 수 있으며, 답변이 등록되면 파란색 '답변완료' 라벨이 표시됩니다.
+* 문의 삭제 시 서버에서 작성자를 확인해 본인의 문의만 삭제되도록 했습니다.
+* 답변 등록은 서버에서 관리자 권한을 확인한 뒤 처리합니다.
+
+### 4. 🎓 AI 강의 페이지
+* DB에 저장된 추천 강의를 카드 목록으로 보여주고, 제목 검색, 카테고리 필터, 페이지네이션(12개 단위)을 구현했습니다.
+* 검색어 입력 시 300ms 디바운스를 적용해, 입력할 때마다 필터링이 반복 실행되지 않도록 했습니다.
